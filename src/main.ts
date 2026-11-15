@@ -1,6 +1,6 @@
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
-import { bindFlmngr } from "@flmngr/flmngr-server-node-nest-express";
+import { bindFlmngr } from "@edsdk/flmngr-server-node-nest-express";
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);

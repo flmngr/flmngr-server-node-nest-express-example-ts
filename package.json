@@ -1,14 +1,14 @@
 {
-  "name": "flmngr-server-node-nest-example-ts",
+  "name": "flmngr-server-node-nest-express-example-ts",
   "version": "1.5.3",
-  "description": "",
+  "description": "Example of using Flmngr Node Nest module in your TypeScript app or website",
   "private": true,
   "author": {
     "name": "EdSDK",
     "url": "https://edsdk.com/"
   },
   "homepage": "https://flmngr.com",
-  "repository": "https://github.com/flmngr/flmngr-server-node-express-example-ts",
+  "repository": "https://github.com/flmngr/flmngr-server-node-nest-express-example-ts",
   "license": "LGPL v3",
   "scripts": {
     "build": "nest build",
@@ -30,7 +30,7 @@
     "@nestjs/platform-express": "^9.0.0",
     "reflect-metadata": "^0.1.13",
     "rxjs": "^7.2.0",
-    "@flmngr/flmngr-server-node-nest-express": "^1.5.3"
+    "@edsdk/flmngr-server-node-nest-express": "^1.0.0"
   },
   "devDependencies": {
     "@nestjs/cli": "^9.0.0",
