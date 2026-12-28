@@ -18,7 +18,8 @@ async function bootstrap() {
 
   // Server started successfully
   console.log("Nest server with Flmngr started")
-  console.log("Flmngr.urlFileManager = \"http://" + HOST + ":" + PORT + "/flmngr\"");
+  console.log("Set this URL as the File Manager URL in your Dashboard (File manager → Storage): http://" + HOST + ":" + PORT + "/flmngr");
+  console.log("and this one as the Files URL: http://" + HOST + ":" + PORT + "/files/");
   console.log("Live demo: http://" + HOST + ":" + PORT + "");
 }
 bootstrap();

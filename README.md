@@ -12,6 +12,18 @@ See `src/main.ts` to see how to easily add Flmngr routes using `bindFlmngr(..)` 
 
 **Hint:** you can fork the sample if starting a new Nest project where need the Flmngr file manager to be included.
 
+
+## Link the sample with your API key
+
+Flmngr takes the address of its server from the API key it runs on, so the sample needs a key of your own:
+
+1. Get a free API key in the [Dashboard](https://flmngr.com/dashboard).
+2. Open the key's **File manager → Storage** section there and click **Configure** on the **Self-hosted** card. Set **File Manager URL** to `http://127.0.0.1:3000/flmngr` and **Files URL** to `http://127.0.0.1:3000/files/`: the two routes `bindFlmngr(..)` serves in this sample.
+3. Put the key into `public/flmngr-example.js`.
+
+Until you do, the sample runs on the default free key, and the file manager asks for your own key when you open it.
+
+
 ## About Flmngr
 
 [![Flmngr file manager screenshot](https://flmngr.com/img/browsing.jpg)](https://flmngr.com)
